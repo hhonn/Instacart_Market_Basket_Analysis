@@ -1,0 +1,2 @@
+orders_total,prior_orders,train_orders,customers,prior_order_lines,products_bought,avg_basket_size,median_basket_size,reorder_rate
+3421083,3214874,131209,206209,32434489,49677,10.09,8.0,0.5897

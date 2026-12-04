@@ -1,0 +1,31 @@
+antecedents,consequents,support,confidence,lift
+Organic Garlic + Organic Hass Avocado,Organic Yellow Onion,0.0015,0.2764,7.8945
+Bag of Organic Bananas + Organic Garlic,Organic Yellow Onion,0.0018,0.2691,7.6841
+Organic Baby Spinach + Organic Yellow Onion,Organic Garlic,0.0016,0.2578,7.6643
+Organic Hass Avocado + Organic Yellow Onion,Organic Garlic,0.0015,0.2411,7.1681
+Organic Baby Spinach + Organic Garlic,Organic Yellow Onion,0.0016,0.2436,6.9565
+Bag of Organic Bananas + Organic Yellow Onion,Organic Garlic,0.0018,0.2246,6.6752
+Limes + Organic Avocado,Large Lemon,0.002,0.2942,6.2728
+Large Lemon + Organic Avocado,Limes,0.002,0.2657,6.0905
+Organic Baby Spinach + Organic Lemon,Organic Hass Avocado,0.0016,0.3808,5.671
+Bag of Organic Bananas + Organic Lemon,Organic Hass Avocado,0.0026,0.3707,5.5206
+Organic Lemon + Organic Strawberries,Organic Hass Avocado,0.0018,0.3665,5.4577
+Banana + Limes,Large Lemon,0.0025,0.254,5.4156
+Limes + Organic Baby Spinach,Large Lemon,0.0016,0.2529,5.3919
+Large Lemon + Organic Baby Spinach,Limes,0.0016,0.2334,5.3513
+Organic Baby Spinach + Organic Hass Avocado,Organic Lemon,0.0016,0.1449,5.1685
+Bag of Organic Bananas + Organic Cucumber,Organic Hass Avocado,0.0023,0.3285,4.893
+Bag of Organic Bananas + Organic Tomato Cluster,Organic Hass Avocado,0.0015,0.321,4.7803
+Organic Hass Avocado + Organic Strawberries,Organic Lemon,0.0018,0.1336,4.7681
+Bag of Organic Bananas + Organic Hass Avocado,Organic Lemon,0.0026,0.1312,4.6826
+Banana + Large Lemon,Cucumber Kirby,0.0018,0.14,4.5759
+Banana + Large Lemon,Limes,0.0025,0.1961,4.4955
+Bag of Organic Bananas + Organic Hass Avocado,Organic Cucumber,0.0023,0.114,4.4879
+Organic Hass Avocado + Organic Strawberries,Organic Raspberries,0.0024,0.1838,4.3837
+Large Lemon + Organic Baby Spinach,Organic Avocado,0.0016,0.2363,4.3337
+Bag of Organic Bananas + Organic Raspberries,Organic Hass Avocado,0.0036,0.2909,4.3328
+Bag of Organic Bananas + Organic Hass Avocado,Organic Raspberries,0.0036,0.1809,4.3132
+Bag of Organic Bananas + Organic Strawberries,Organic Raspberries,0.0035,0.1793,4.2744
+Apple Honeycrisp Organic + Bag of Organic Bananas,Organic Hass Avocado,0.0021,0.286,4.2595
+Bag of Organic Bananas + Organic Garlic,Organic Hass Avocado,0.0019,0.2858,4.2568
+Bag of Organic Bananas + Organic Yellow Onion,Organic Hass Avocado,0.0022,0.285,4.2443

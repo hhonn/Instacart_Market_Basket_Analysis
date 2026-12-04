@@ -1,0 +1,13 @@
+# Takra basket explorer (web-app/, Vite + React). The data files are already in web-app/public/data.
+[build]
+  base = "web-app"
+  publish = "dist"
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

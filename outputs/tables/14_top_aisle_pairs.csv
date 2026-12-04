@@ -1,0 +1,16 @@
+antecedent,consequent,pair_orders,support,confidence,lift
+laundry,cleaning products,13928,0.0043,0.174,6.3226
+frozen vegan vegetarian,tofu meat alternatives,16122,0.005,0.2058,6.2389
+laundry,dish detergents,12096,0.0038,0.1511,5.5204
+dish detergents,cleaning products,12511,0.0039,0.1422,5.1649
+body lotions soap,paper goods,10500,0.0033,0.2955,4.7097
+pasta sauce,dry pasta,62502,0.0194,0.3136,4.4397
+cleaning products,paper goods,23084,0.0072,0.2609,4.1575
+latino foods,canned meals beans,18365,0.0057,0.2703,3.8814
+laundry,paper goods,19323,0.006,0.2414,3.8472
+latino foods,tortillas flat bread,14566,0.0045,0.2144,3.8126
+canned meals beans,canned jarred vegetables,58695,0.0183,0.2622,3.5628
+dish detergents,paper goods,19210,0.006,0.2183,3.4783
+food storage,paper goods,11751,0.0037,0.2099,3.3447
+oral hygiene,paper goods,11685,0.0036,0.2098,3.3437
+buns rolls,hot dogs bacon sausage,28700,0.0089,0.2747,3.2682
