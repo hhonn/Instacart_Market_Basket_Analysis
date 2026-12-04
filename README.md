@@ -2,7 +2,7 @@
 
 Which groceries end up in the same basket? Association rules mined from **3.2 million Instacart orders (32 million order lines)** with SQL and FP-Growth, then checked against each customer's next order.
 
-**Live app: [takra.netlify.app](https://takra.netlify.app)**. Pick a product or an aisle, see what people buy with it, and whether that still held in their next order.
+**Live app: [takra-mba.netlify.app](https://takra-mba.netlify.app)**. Pick a product or an aisle, see what people buy with it, and whether that still held in their next order.
 
 Course project for 05506212 Data Mining Techniques, KMITL.
 
